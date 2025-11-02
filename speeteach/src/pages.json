@@ -1,0 +1,175 @@
+{
+  "easycom": {
+    "autoscan": true,
+    "custom": {
+      // uni-ui 规则如下配置
+      "^uni-(.*)": "@dcloudio/uni-ui/lib/uni-$1/uni-$1.vue",
+      "^wd-(.*)": "wot-design-uni/components/wd-$1/wd-$1.vue"
+    }
+  },
+  "pages": [
+    //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+    {
+      "path": "pages/login/index",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/tabbar/index/index",
+      "style": {
+        "navigationBarTitleText": "首页",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/tabbar/message/index",
+      "style": {
+        "navigationBarTitleText": "消息",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/tabbar/note/index",
+      "style": {
+        "navigationBarTitleText": "笔记",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/tabbar/my/index",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/register/index",
+      "style": {
+        "navigationBarTitleText": "注册",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/sampleLibrary/index",
+      "style": {
+        "navigationBarTitleText": "声音样本库",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/class/index",
+      "style": {
+        "navigationBarTitleText": "班级"
+      }
+    },
+    {
+      "path": "pages/tabbar/note/addNote/index",
+      "style": {
+        "navigationBarTitleText": "添加笔记",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/tabbar/note/updateNote/index",
+      "style": {
+        "navigationBarTitleText": "修改笔记",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/tabbar/message/addMessage/index",
+      "style": {
+        "navigationBarTitleText": "添加消息"
+      }
+    },
+    {
+      "path": "pages/tabbar/message/checkMessage/index",
+      "style": {
+        "navigationBarTitleText": "查看消息"
+      }
+    },
+    {
+      "path": "pages/pronunciation/index",
+      "style": {
+        "navigationBarTitleText": "发音矫正"
+      }
+    },
+    {
+      "path": "pages/pronunciation/sentence/index",
+      "style": {
+        "navigationBarTitleText": "句子练习"
+      }
+    },
+    {
+      "path": "pages/pronunciation/word/index",
+      "style": {
+        "navigationBarTitleText": "单词练习"
+      }
+    },
+    {
+      "path": "pages/review/index",
+      "style": {
+        "navigationBarTitleText": "复习"
+      }
+    },
+    {
+      "path": "pages/tabbar/my/changeInfo/index",
+      "style": {
+        "navigationBarTitleText": "修改个人信息"
+      }
+    },
+    {
+      "path": "pages/tabbar/my/myClass/index",
+      "style": {
+        "navigationBarTitleText": "我的班级"
+      }
+    },
+    {
+      "path": "pages/tabbar/my/classDetail/index",
+      "style": {
+        "navigationBarTitleText": "班级信息"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#fff",
+    "backgroundColor": "#fff",
+    "enableShareAppMessage": false
+  },
+  "tabBar": {
+    "color": "#707070",
+    "selectedColor": "#6a5acd",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "text": "首页",
+        "pagePath": "pages/tabbar/index/index",
+        "iconPath": "static/tabs/home/home_default.png",
+        "selectedIconPath": "static/tabs/home/home_selected.png"
+      },
+      {
+        "text": "消息",
+        "pagePath": "pages/tabbar/message/index",
+        "iconPath": "static/tabs/message/message_default.png",
+        "selectedIconPath": "static/tabs/message/message_selected.png"
+      },
+      {
+        "text": "笔记",
+        "pagePath": "pages/tabbar/note/index",
+        "iconPath": "static/tabs/note/note_default.png",
+        "selectedIconPath": "static/tabs/note/note_selected.png"
+      },
+      {
+        "text": "我的",
+        "pagePath": "pages/tabbar/my/index",
+        "iconPath": "static/tabs/my/user_default.png",
+        "selectedIconPath": "static/tabs/my/user_selected.png"
+      }
+    ]
+  }
+}
